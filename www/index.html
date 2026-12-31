@@ -66,6 +66,7 @@
   select { font: inherit; font-size: 16px; padding: 6px 8px; border-radius: 10px; border: 2px solid #f0d2a8; background: #fff; color: #3d2414; }
   #bildirim { position: fixed; top: calc(var(--ust) + 70px); left: 50%; transform: translateX(-50%); background: #fff3e0; color: #a2380f; font-weight: 800; padding: 10px 18px;
               border-radius: 14px; z-index: 20; opacity: 0; transition: opacity .25s; pointer-events: none; white-space: nowrap; }
+  .zor { display: inline-block; vertical-align: middle; margin-left: 6px; background: #d62839; color: #fff; font-size: 12px; font-weight: 900; letter-spacing: .5px; border-radius: 8px; padding: 2px 7px; text-shadow: none; }
 </style>
 </head>
 <body>
@@ -176,6 +177,8 @@ const DIL = {
         tut1: "Tocca un barattolo, poi un altro per versare", tut2: "La spezia si versa solo sulla stessa spezia o in un barattolo vuoto", tut3: "Riempi ogni barattolo con una sola spezia",
         hidden: "Spezie nascoste! Si rivelano quando scoperte", noCoins: "Monete insufficienti", noUndo: "Annullamenti finiti", oneJar: "Un solo barattolo extra per livello" }
 };
+const ZOR_AD = {"en": "HARD", "tr": "ZOR", "es": "DIFÍCIL", "pt": "DIFÍCIL", "de": "SCHWER", "fr": "DIFFICILE", "id": "SULIT", "it": "DIFFICILE"};
+const zorBolum = (n) => n >= 10 && n % 5 === 0;   // her 5 bölümde bir zor bölüm
 const DIL_ADLARI = { en: "English", tr: "Türkçe", es: "Español", pt: "Português", de: "Deutsch", fr: "Français", id: "Bahasa Indonesia", it: "Italiano" };
 
 /* ================== BAHARATLAR ==================
@@ -195,7 +198,8 @@ const BAHARATLAR = [
   { r: "#b7c24a", k: "#e6ef8a", d: "tane",  ad: { en: "Cardamom", tr: "Kakule", es: "Cardamomo", pt: "Cardamomo", de: "Kardamom", fr: "Cardamome", id: "Kapulaga", it: "Cardamomo" } },
 ];
 const KAP = 4; // kavanoz kapasitesi
-function renkSayisi(n) { if (n === 1) return 2; if (n === 2) return 3; return Math.min(3 + Math.floor((n - 2) / 3), BAHARATLAR.length); }
+// Test geri bildirimi ("çok kolay") üzerine: renkler daha hızlı artar
+function renkSayisi(n) { if (n === 1) return 2; if (n === 2) return 3; return Math.min(4 + Math.floor((n - 3) / 2), BAHARATLAR.length); }
 function baharatAcilis(i) { for (let n = 1; n < 500; n++) if (renkSayisi(n) > i) return n; return 999; }
 
 /* ================== KAYIT ================== */
@@ -241,7 +245,22 @@ function coz(kavanozlar, limit = 150000) {
 }
 
 /* ================== BÖLÜM ÜRETİCİ ================== */
+/* Zor bölüm: tek boş kavanoz. Çözülebilen dizilişler önceden bilgisayarla bulundu:
+   ZOR_TOHUM[k] = [renk sayısı, tohum]; k = (bölüm - 10) / 5. Liste bitince başa döner. */
+const ZOR_TOHUM = [[5,1018,19],[5,1048,18],[6,1108,20],[6,1170,22],[6,1188,20],[7,1244,23],[7,1300,25],[7,1321,25],[7,1437,24],[8,1492,31],[8,1670,28],[8,1811,30],[8,1927,31],[8,2117,29],[9,2439,30],[9,2994,31],[9,3809,32],[9,4209,30],[9,4316,30],[9,4929,33],[10,5768,36],[10,7121,36],[10,8145,38],[10,8484,35],[10,10025,35],[10,10852,36],[10,11605,34],[10,13381,37],[10,14663,38],[10,16243,36]];
+function karistir(rk, tohum) {
+  const r = rng(tohum), torba = []; for (let c = 0; c < rk; c++) for (let k = 0; k < KAP; k++) torba.push(c);
+  for (let i = torba.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [torba[i], torba[j]] = [torba[j], torba[i]]; }
+  const kav = []; for (let i = 0; i < rk; i++) kav.push(torba.slice(i * KAP, i * KAP + KAP)); return kav;
+}
+function zorUret(n) {
+  if (!ZOR_TOHUM.length) return null;
+  const [rk, tohum, uz] = ZOR_TOHUM[((n - 10) / 5) % ZOR_TOHUM.length];
+  const kav = karistir(rk, tohum); kav.push([]);
+  return { kavanozlar: kav, gizli: kav.map((k) => k.map(() => false)), cozumUzunluk: uz };
+}
 function bolumUret(n) {
+  if (zorBolum(n)) { const z = zorUret(n); if (z) return z; }
   const rk = renkSayisi(n), bos = 2;
   for (let deneme = 0; deneme < 60; deneme++) {
     const r = rng(n * 104729 + deneme * 31337 + 3);
@@ -255,9 +274,9 @@ function bolumUret(n) {
     const { cozum } = coz(kav);
     if (!cozum) continue;
     if (n > 4 && cozum.length < rk * 1.6) continue;          // çok kısa çözüm = sıkıcı
-    // gizli katmanlar: 12. bölümden itibaren, her 3 bölümün ikisinde
+    // gizli katmanlar: 8. bölümden itibaren, her 3 bölümün ikisinde
     const gizli = kav.map((k) => k.map(() => false));
-    if (n >= 12 && n % 3 !== 0) kav.forEach((k, i) => k.forEach((_, j) => { if (j < 2) gizli[i][j] = true; }));
+    if (n >= 8 && n % 3 !== 0) kav.forEach((k, i) => k.forEach((_, j) => { if (j < 2) gizli[i][j] = true; }));
     return { kavanozlar: kav, gizli, cozumUzunluk: cozum.length };
   }
   // güvenli yedek: çözülmesi garanti basit düzen
@@ -323,7 +342,7 @@ function bolumBaslat(n) {
   kav.forEach((k, i) => { if (tamam(k) && k.length) kapakAnim[i] = 1; });
   oyunda = true; yerlesim(); hudGuncelle();
   const ipucu = { 1: T("tut1"), 2: T("tut2"), 3: T("tut3") };
-  if (n === 12) metinGoster(T("hidden"), 4); else metinGoster(ipucu[n] || "", n <= 3 ? 999 : 0);
+  if (n === 8) metinGoster(T("hidden"), 4); else metinGoster(ipucu[n] || "", n <= 3 ? 999 : 0);
 }
 
 /* ================== GİRİŞ ================== */
@@ -517,7 +536,7 @@ function dongu(s) {
 const $ = (id) => document.getElementById(id);
 const KAVANOZ_FIYAT = 80;
 function hudGuncelle() {
-  $("seviye").textContent = T("level") + " " + kayit.seviye;
+  $("seviye").innerHTML = T("level") + " " + kayit.seviye + (zorBolum(kayit.seviye) ? `<span class="zor">${ZOR_AD[kayit.dil]}</span>` : "");
   document.querySelectorAll(".paraSay").forEach((e) => (e.textContent = kayit.altin));
   $("geriRozet").textContent = geriHak; $("geriBtn").classList.toggle("pasif", !gecmis.length || geriHak <= 0);
   $("kavanozRozet").innerHTML = ekKavanoz ? "✓" : ((window.odulluHazir && window.odulluHazir()) ? "▶" : KAVANOZ_FIYAT + '<svg style="width:13px;height:13px"><use href="#altin"/></svg>');
@@ -619,7 +638,7 @@ try {
 } catch (e) {}
 window.addEventListener("resize", boyutla);
 boyutla(); dilUygula(); ekranGoster("ana"); requestAnimationFrame(dongu); requestAnimationFrame(anaCiz);
-window.__sb = { bolumUret, coz, renkSayisi, kayit, dokun: (i) => kavanozaDokun(i), durum: () => ({ kav, gizli, anim, bitti, yer }) };
+window.__sb = { karistir, zorUret, ZOR_TOHUM, bolumUret, coz, renkSayisi, kayit, dokun: (i) => kavanozaDokun(i), durum: () => ({ kav, gizli, anim, bitti, yer }) };
 </script>
 </body>
 </html>
