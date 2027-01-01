@@ -1,0 +1,31 @@
+cihaz sdk_gphone64_x86_64 14 Physical size: 1080x2340
+sürüm versionName=1.8 izinler ["android.permission.INTERNET","android.permission.VIBRATE","com.google.android.gms.permission.AD_ID"]
+Starting: Intent { cmp=tv.dukkan.spicebazaar/.MainActivity } Status: ok LaunchState: COLD Activity: tv.dukkan.spicebazaar/.MainActivity TotalTime: 5083 WaitTime: 5088 Complete 
+web alanı [0,136,1080,2274] ekran [393,778,2.75,"en","Chrome/113.0.5672.136"]
+banner yüksekliği 61px reklamın altında kalan düğme [] ödüllü hazır false
+ayarlarda reklamın altında kalan []
+diğerlerinde reklamın altında kalan []
+bağlantı açılınca topResumedActivity=ActivityRecord{d3a2099 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity t9}
+geri 1: açık pencere ["ayarOrtu"]
+geri 2: açık pencere []
+titreşim true
+titreşim kaydı ["createTime: 01-01 17:58:26.785, startTime: 01-01 17:58:26.802, endTime: 01-01 17:58:26.865, durationMs: 80, status: finished, effect: Mono{mEffect=Composed{segments=[Step{amplitude=1.0, frequencyHz=0."]
+oyunda reklamın altında kalan []
+bölüm 10 reklamın altında kalan []
+bölüm 24 reklamın altında kalan []
+bölüm 45 reklamın altında kalan []
+ödüllü hazır true
+ödüllü açıldı topResumedActivity=ActivityRecord{2ea04d5 u0 tv.dukkan.spicebazaar/com.google.android.gms.ads.AdActivity t8}
+ödüllü kapandı 10
+ödül verildi [8,9]
+erken bölümde 6
+üstte topResumedActivity=ActivityRecord{a9484ec u0 tv.dukkan.spicebazaar/.MainActivity t8}
+tam ekran açıldı topResumedActivity=ActivityRecord{33cda4b u0 tv.dukkan.spicebazaar/com.google.android.gms.ads.AdActivity t8} devam 0
+tam ekran kapandı 10
+devam sayısı 1
+sonraki [25,0]
+geri tuşu: ana ekran true
+çökme 0 0
+konsol ["Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')","Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')","Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')"]
+reklam hatası []
+süre 318356
