@@ -1,0 +1,216 @@
+=== LANGUAGE: tr-TR ===
+[App name]
+Spice Bazaar: Baharat Dizme
+
+[Short description]
+Renkli baharatları kavanozlara ayır! Süre sınırı olmayan sakin bir bulmaca.
+
+[Full description]
+Sıcacık, cıvıl cıvıl bir baharat çarşısına gir! Kavanozlar birbirine karışmış, onları ayırmak sana düşüyor.
+
+Bir kavanoza dokun, sonra dökmek istediğin kavanoza dokun. Baharat yalnızca aynı baharatın üstüne ya da boş kavanoza dökülür. Her kavanozu tek baharatla doldur, kapağı kapansın.
+
+NEDEN SEVECEKSİN
+• Çarşı havasında, dinlendirici bir ayırma bulmacası
+• Rafına 12 gerçek baharat topla: safran, sumak, zerdeçal, nane, tarçın, lavanta ve dahası
+• Dokulu baharatlar renkleri ayırt etmene yardımcı olur
+• İlerleyen bölümlerdeki gizli katmanlar oyunu taze ve zorlu tutar
+• Takılınca hamleni geri al ya da ek kavanoz ekle
+• Her bölümün çözülebildiği denetlenir
+• Süre yok, baskı yok: kendi hızında oyna
+• Her bölümden sonra zorunlu reklam yok
+• İnternetsiz oynanır
+• Türkçe ve 7 dil daha
+
+NASIL OYNANIR
+1. Bir kavanoza dokunup en üstteki baharatı al.
+2. Dökmek için başka bir kavanoza dokun.
+3. Her baharatı kendi kavanozuna ayırınca kazanırsın.
+
+Rafını doldur, çarşının ustası ol!
+
+=== LANGUAGE: es-419 ===
+[App name]
+Spice Bazaar: ordena colores
+
+[Short description]
+¡Ordena especias de colores en frascos! Un puzzle tranquilo y sin tiempo.
+
+[Full description]
+¡Entra en un cálido y animado bazar de especias! Los frascos están mezclados y te toca ordenarlos.
+
+Toca un frasco y luego otro para verter. Las especias solo se vierten sobre la misma especia o en un frasco vacío. Llena cada frasco con una sola especia y se cerrará con su tapa.
+
+POR QUÉ TE VA A GUSTAR
+• Puzzle de ordenar relajante, con un hermoso ambiente de bazar
+• 12 especias reales para tu estante: azafrán, zumaque, cúrcuma, menta, canela, lavanda y más
+• Las especias con textura te ayudan a distinguir los colores
+• Las capas ocultas de los niveles avanzados lo mantienen fresco y desafiante
+• Deshaz movimientos o agrega un frasco extra cuando te atasques
+• Comprobamos que cada nivel tenga solución
+• Sin tiempo ni presión: juega a tu ritmo
+• Sin anuncios obligatorios después de cada nivel
+• Funciona sin internet
+• Disponible en español y 7 idiomas más
+
+CÓMO JUGAR
+1. Toca un frasco para tomar la especia de arriba.
+2. Toca otro frasco para verterla.
+3. Ordena cada especia en su propio frasco para ganar.
+
+¡Llena tu estante y conviértete en maestro del bazar!
+
+=== LANGUAGE: pt-BR ===
+[App name]
+Spice Bazaar: separe as cores
+
+[Short description]
+Separe temperos coloridos em potes! Um puzzle tranquilo e sem tempo.
+
+[Full description]
+Entre em um bazar de temperos acolhedor e movimentado! Os potes estão misturados e cabe a você organizar tudo.
+
+Toque em um pote e depois em outro para despejar. O tempero só cai sobre o mesmo tempero ou em um pote vazio. Encha cada pote com um único tempero e ele ganha a tampa.
+
+POR QUE VOCÊ VAI GOSTAR
+• Puzzle de separar relaxante, com um lindo clima de bazar
+• 12 temperos reais para a sua prateleira: açafrão, sumagre, cúrcuma, hortelã, canela, lavanda e outros
+• Os temperos com textura ajudam você a diferenciar as cores
+• Camadas escondidas nas fases avançadas mantêm o desafio
+• Desfaça jogadas ou adicione um pote extra quando travar
+• Verificamos se cada fase tem solução
+• Sem tempo e sem pressão: jogue no seu ritmo
+• Sem anúncios obrigatórios depois de cada fase
+• Funciona sem internet
+• Disponível em português e mais 7 idiomas
+
+COMO JOGAR
+1. Toque em um pote para pegar o tempero de cima.
+2. Toque em outro pote para despejar.
+3. Separe cada tempero no seu próprio pote para vencer.
+
+Encha a prateleira e vire mestre do bazar!
+
+=== LANGUAGE: de-DE ===
+[App name]
+Spice Bazaar: Farben sortieren
+
+[Short description]
+Sortiere bunte Gewürze in Gläser! Gemütliches Puzzle ohne Zeitdruck.
+
+[Full description]
+Betritt einen warmen, belebten Gewürzbasar! Die Gläser sind durcheinander und du bringst Ordnung hinein.
+
+Tippe auf ein Glas und dann auf ein anderes, um umzufüllen. Gewürze lassen sich nur auf dasselbe Gewürz oder in ein leeres Glas schütten. Fülle jedes Glas mit nur einem Gewürz, dann bekommt es seinen Deckel.
+
+DARUM WIRST DU ES MÖGEN
+• Entspanntes Sortierspiel in schöner Basar-Atmosphäre
+• 12 echte Gewürze für dein Regal: Safran, Sumach, Kurkuma, Minze, Zimt, Lavendel und mehr
+• Gewürze mit Struktur helfen dir, die Farben zu unterscheiden
+• Verborgene Schichten in späteren Levels sorgen für Abwechslung
+• Nimm Züge zurück oder füge ein Extraglas hinzu, wenn du feststeckst
+• Jedes Level wird auf Lösbarkeit geprüft
+• Keine Uhr, kein Druck: Spiele in deinem Tempo
+• Keine Zwangswerbung nach jedem Level
+• Ohne Internet spielbar
+• Auf Deutsch und in 7 weiteren Sprachen
+
+SO WIRD GESPIELT
+1. Tippe auf ein Glas, um das oberste Gewürz zu nehmen.
+2. Tippe auf ein anderes Glas, um es hineinzuschütten.
+3. Sortiere jedes Gewürz in sein eigenes Glas und gewinne.
+
+Fülle dein Regal und werde Meister des Basars!
+
+=== LANGUAGE: fr-FR ===
+[App name]
+Spice Bazaar : tri de couleurs
+
+[Short description]
+Triez des épices colorées dans des bocaux ! Un puzzle paisible, sans chrono.
+
+[Full description]
+Entrez dans un bazar aux épices chaleureux et animé ! Les bocaux sont tout mélangés, à vous de les trier.
+
+Touchez un bocal, puis un autre pour verser. Une épice ne se verse que sur la même épice ou dans un bocal vide. Remplissez chaque bocal d'une seule épice et il reçoit son couvercle.
+
+POURQUOI VOUS ALLEZ AIMER
+• Un jeu de tri reposant dans une belle ambiance de bazar
+• 12 vraies épices à réunir sur votre étagère : safran, sumac, curcuma, menthe, cannelle, lavande et d'autres
+• Les épices texturées vous aident à distinguer les couleurs
+• Des couches cachées renouvellent le défi dans les niveaux avancés
+• Annulez un coup ou ajoutez un bocal quand vous êtes bloqué
+• Chaque niveau est vérifié : il a une solution
+• Pas de chrono, pas de pression : jouez à votre rythme
+• Pas de publicité imposée après chaque niveau
+• Jouable sans internet
+• Disponible en français et dans 7 autres langues
+
+COMMENT JOUER
+1. Touchez un bocal pour prendre l'épice du dessus.
+2. Touchez un autre bocal pour la verser.
+3. Triez chaque épice dans son propre bocal pour gagner.
+
+Remplissez votre étagère et devenez le maître du bazar !
+
+=== LANGUAGE: id ===
+[App name]
+Spice Bazaar: Susun Warna
+
+[Short description]
+Susun rempah warna-warni ke dalam stoples! Puzzle santai tanpa batas waktu.
+
+[Full description]
+Masuklah ke pasar rempah yang hangat dan ramai! Semua stoples tercampur dan tugasmu merapikannya.
+
+Ketuk satu stoples, lalu ketuk stoples lain untuk menuang. Rempah hanya bisa dituang ke rempah yang sama atau ke stoples kosong. Isi setiap stoples dengan satu rempah dan tutupnya akan terpasang.
+
+KENAPA KAMU AKAN SUKA
+• Puzzle menyusun yang santai dengan suasana pasar yang indah
+• 12 rempah asli untuk rakmu: kuma-kuma, sumak, kunyit, mint, kayu manis, lavender, dan lainnya
+• Rempah bertekstur membantumu membedakan warna
+• Lapisan tersembunyi di level lanjut membuatnya tetap seru dan menantang
+• Batalkan langkah atau tambah stoples saat buntu
+• Setiap level sudah diperiksa bisa diselesaikan
+• Tanpa batas waktu, tanpa tekanan: main sesukamu
+• Tidak ada iklan wajib setelah setiap level
+• Bisa dimainkan tanpa internet
+• Tersedia dalam bahasa Indonesia dan 7 bahasa lain
+
+CARA BERMAIN
+1. Ketuk stoples untuk mengambil rempah paling atas.
+2. Ketuk stoples lain untuk menuangnya.
+3. Susun setiap rempah ke stoplesnya sendiri untuk menang.
+
+Penuhi rakmu dan jadilah ahli pasar rempah!
+
+=== LANGUAGE: it-IT ===
+[App name]
+Spice Bazaar: ordina i colori
+
+[Short description]
+Ordina spezie colorate nei barattoli! Un puzzle rilassante e senza tempo.
+
+[Full description]
+Entra in un caldo e vivace bazar di spezie! I barattoli sono tutti mescolati e tocca a te metterli in ordine.
+
+Tocca un barattolo e poi un altro per versare. Una spezia si versa solo sulla stessa spezia o in un barattolo vuoto. Riempi ogni barattolo con una sola spezia e avrà il suo coperchio.
+
+PERCHÉ TI PIACERÀ
+• Gioco di ordinamento rilassante in una bella atmosfera da bazar
+• 12 vere spezie per la tua mensola: zafferano, sommacco, curcuma, menta, cannella, lavanda e altre
+• Le spezie con texture ti aiutano a distinguere i colori
+• Gli strati nascosti dei livelli avanzati mantengono viva la sfida
+• Annulla le mosse o aggiungi un barattolo quando sei bloccato
+• Controlliamo che ogni livello abbia una soluzione
+• Niente tempo, niente pressione: gioca al tuo ritmo
+• Nessuna pubblicità obbligatoria dopo ogni livello
+• Si gioca senza internet
+• Disponibile in italiano e in altre 7 lingue
+
+COME SI GIOCA
+1. Tocca un barattolo per prendere la spezia in cima.
+2. Tocca un altro barattolo per versarla.
+3. Metti ogni spezia nel suo barattolo per vincere.
+
+Riempi la mensola e diventa il maestro del bazar!
